@@ -1,0 +1,33 @@
+# Core LangChain packages - compatible versions
+langchain-core==0.2.40
+langchain==0.2.17
+langchain-openai==0.1.25
+langchain-community==0.2.19
+langchain-text-splitters==0.2.4
+
+# LangGraph for multi-agent orchestration (use latest available)
+langgraph>=0.2.0
+
+# Web search and vector store
+tavily-python>=0.3.0
+chromadb>=0.4.0
+
+# Embeddings and utilities
+openai>=1.0.0
+tiktoken>=0.5.0
+
+# Python dependencies
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+async-timeout==4.0.3
+
+# Web frameworks
+streamlit>=1.30.0
+fastapi>=0.100.0
+uvicorn>=0.20.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Additional utilities
+requests>=2.31.0
